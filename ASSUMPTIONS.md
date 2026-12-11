@@ -1,5 +1,7 @@
 # Delivery decision assumptions
 
+I made the assumptions a bit more detailed using claude
+
 1. “Retried at most 3 times” permits one first attempt and three retries, for four attempts total. SF2001 has four failed attempts, so its decision is `RETURN_TO_SELLER`.
 2. SF1001 has two identical rows. Together they count as one attempt.
 3. Use `attempted_at` to identify the latest attempt regardless of CSV row order. SF1022 ends in `DELIVERED`.

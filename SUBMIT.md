@@ -46,6 +46,8 @@ For now, complete only Step 1.
 
 ## 3. Assumptions I made
 
+I made the assumptions a bit more detailed using claude 
+
 - One initial attempt and three retries allow four attempts total. All failures count regardless of reason or hub. SF2001 reached four failures and goes back to the seller.
 - Identical rows count once, as with SF1001. Attempt timestamps determine the latest outcome. SF1022 ends in `DELIVERED` even though older attempts appear later in the file.
 - Shipments whose latest outcome is `DELIVERED` receive no action. SF1015 was delivered after a refusal. SF2002 has a failure after delivery, so it goes to support for review.
@@ -57,7 +59,7 @@ See [ASSUMPTIONS.md](ASSUMPTIONS.md) for the full list.
 
 ## 4. One thing the AI got wrong and how I caught it
 
-Claude gave me the git command `git remote add origin <repo-url>` with a placeholder. Run as written, Windows rejected it with "The syntax of the command is incorrect". I caught it from that error and replaced the placeholder with my real GitHub repo URL.
+AI didn't make any grave mistakes as it was a not an overly complicated project. Only mistake I can say is that claude gave me the git command `git remote add origin <repo-url>` with a placeholder. I just used my repo link and ran it. 
 
 ## 5. One bug I hit and how I fixed it
 
