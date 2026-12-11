@@ -1,4 +1,4 @@
-# Delivery decisions
+# P1: Failed Delivery Triage
 
 This Flask app reads `p1_delivery_attempts.csv` and shows the next action and reason for each undelivered shipment. Choose a hub to filter the table, decision counts, and hidden-delivery count.
 
